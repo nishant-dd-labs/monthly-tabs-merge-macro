@@ -55,7 +55,7 @@ If Excel says that macros are blocked because the file came from the internet, c
 | | |
 | --- | --- |
 | LibreOffice 24.2, both workbooks | Yes. Results compared row by row with a separate calculation in Python |
-| Excel for Windows, 64-bit | Not yet |
+| Excel for Windows, 64-bit | Yes, version 16.0.20729 (Microsoft 365), on 26 December 2026. The old macro stops with the message above. The repaired one merged 3,827 of 3,844 rows and listed 17 |
 | Excel for Mac | Not yet |
 
 In LibreOffice the old macro's Windows call was replaced by an empty function, because it exists only on Windows.
