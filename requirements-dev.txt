@@ -1,0 +1,4 @@
+openpyxl>=3.1
+xlsxwriter>=3.2
+oletools>=0.60
+pytest>=8
